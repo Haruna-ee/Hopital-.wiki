@@ -49,3 +49,5 @@ USER STORIES
 * -As a user, I want to see my prescriptions in the prescription portal 
 * -As a user, I want to know more about the app without talking an agent
 * -As a user, I want to read blog posts
+
+**NOTE: THE NEXT WIKI COVERS FULL TECHNOLOGY USED FOR THE FRONT END AND HOW TO RUN**
