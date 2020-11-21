@@ -1,4 +1,4 @@
-**Front Technology wiki**
+**Front End Technology wiki**
 
 
 ** Frontend**
