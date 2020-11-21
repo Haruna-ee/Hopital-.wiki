@@ -4,7 +4,7 @@ Welcome to the Hopital- wiki!
 
 
 ISSUES TO RESOLVE
--The standard doctor-patient ratio in Cameroon is 1:10,000 but with the limited health workers ranging from doctors, nurses and midwives, this ratio is presently at 1:40,000. This makes it very difficult for patients to have access to doctors regularly and in a worst-case scenario, people don’t even die before seeing a medical practitioner.
+-The standard doctor-patient ratio in Cameroon is 1:10,000 but with the limited health workers ranging from doctors, nurses and midwives, this ratio is presently at 1:40,000. This makes it very difficult for patients to have access to doctors regularly and in a worst-case scenario, people do even die before seeing a medical practitioner.
 -The rural areas in Cameroon have very limited doctors and medical personnel.
 
 
