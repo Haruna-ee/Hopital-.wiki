@@ -25,7 +25,6 @@ Front-End Stacks
 
 Back-End Stacks
 -Firebase
--Discord API
 -Node js
 
 Database
